@@ -1,0 +1,461 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site oficial do MinhasTarefas 1.0. Consulte a Política de Privacidade, os Termos e Condições e os contactos.">
+  <meta name="theme-color" content="#102a56">
+  <title>MinhasTarefas 1.0 | Tudo Na Mesa</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f7fc;
+      color: #243047;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #102a56;
+      color: white;
+      padding: 18px 20px;
+    }
+
+    .nav {
+      max-width: 1050px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #79c5ff;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #102a56, #1765aa);
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 6vw, 46px);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #e4efff;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 35px auto;
+      padding: 0 18px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      margin-bottom: 22px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(20, 45, 80, 0.06);
+      scroll-margin-top: 20px;
+    }
+
+    h2 {
+      color: #123765;
+      margin-bottom: 16px;
+      font-size: 25px;
+    }
+
+    h3 {
+      color: #1761a0;
+      margin: 22px 0 8px;
+      font-size: 18px;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .updated {
+      color: #718096;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .highlight {
+      background: #edf5ff;
+      border-left: 4px solid #2375c8;
+      padding: 15px;
+      border-radius: 5px;
+      margin: 16px 0;
+    }
+
+    a {
+      color: #1765aa;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      background: #102a56;
+      color: #dce8f7;
+      text-align: center;
+      padding: 28px 18px;
+      margin-top: 45px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: white;
+      margin: 0 8px;
+    }
+
+    @media (max-width: 600px) {
+      .nav {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 55px 18px;
+      }
+
+      .card {
+        padding: 21px;
+      }
+
+      h2 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">MinhasTarefas 1.0</div>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#privacidade">Privacidade</a>
+      <a href="#termos">Termos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <h1>Organiza o teu dia.</h1>
+  <p>
+    MinhasTarefas 1.0 é uma aplicação de produtividade
+    desenvolvida para ajudar a organizar tarefas,
+    notas e outras actividades do dia a dia.
+  </p>
+  <p style="margin-top:20px;">
+    <strong>Desenvolvido por Tudo Na Mesa.</strong>
+  </p>
+</section>
+
+<main class="container">
+
+  <section class="card" id="privacidade">
+    <h2>Política de Privacidade</h2>
+    <p class="updated">Última atualização: 24 de Dezembro de 2026</p>
+
+    <p>
+      Esta Política de Privacidade explica como funciona
+      o tratamento de informações na aplicação
+      MinhasTarefas 1.0, desenvolvida por Tudo Na Mesa.
+    </p>
+
+    <h3>1. Informações armazenadas</h3>
+    <p>
+      A aplicação utiliza armazenamento local no dispositivo
+      para guardar informações necessárias ao seu funcionamento,
+      incluindo tarefas, notas, categorias e configurações.
+    </p>
+
+    <p>
+      O programador não mantém um servidor próprio para
+      receber ou armazenar o conteúdo pessoal das tarefas
+      e notas do utilizador.
+    </p>
+
+    <h3>2. Dados pessoais e recolha de informações</h3>
+    <p>
+      A aplicação não possui, nesta versão, um sistema
+      próprio de criação de contas ou envio de tarefas
+      e notas para servidores do programador.
+    </p>
+
+    <p>
+      Não declaramos que os serviços do sistema Android
+      ou de terceiros nunca processem informações.
+      O funcionamento de determinadas funcionalidades,
+      como o reconhecimento de voz, pode depender dos
+      serviços disponíveis no dispositivo e das
+      configurações escolhidas pelo utilizador.
+    </p>
+
+    <h3>3. Reconhecimento de voz</h3>
+    <p>
+      Quando o utilizador utiliza funcionalidades de
+      reconhecimento de voz, a aplicação pode recorrer
+      ao serviço de reconhecimento de voz disponibilizado
+      pelo Android ou pelo fabricante do dispositivo.
+      O processamento poderá depender do serviço utilizado
+      e das respetivas configurações de privacidade.
+    </p>
+
+    <h3>4. Segurança</h3>
+    <p>
+      A aplicação disponibiliza mecanismos de proteção
+      para determinadas informações e funcionalidades.
+      Algumas informações de segurança são protegidas
+      através de mecanismos criptográficos.
+    </p>
+
+    <p>
+      Apesar das medidas de proteção, nenhum sistema
+      informático pode garantir segurança absoluta.
+      Recomendamos que o utilizador proteja o seu
+      dispositivo e evite partilhar os seus códigos
+      de acesso.
+    </p>
+
+    <h3>5. Cópias de segurança e restauro</h3>
+    <p>
+      A aplicação permite criar cópias de segurança
+      quando o utilizador utiliza essa funcionalidade.
+      Os ficheiros gerados devem ser guardados em local
+      seguro, pois podem conter informações pessoais.
+    </p>
+
+    <p>
+      O utilizador é responsável por proteger os ficheiros
+      de backup e por escolher cuidadosamente onde
+      os guarda ou partilha.
+    </p>
+
+    <h3>6. Publicidade e anúncios</h3>
+    <p>
+      Nesta versão, a integração de publicidade ainda
+      não está activa.
+    </p>
+
+    <p>
+      Caso sejam introduzidos anúncios em futuras
+      actualizações, esta política será actualizada
+      para identificar o fornecedor de publicidade,
+      explicar os dados que poderão ser tratados,
+      as finalidades do tratamento e as opções de
+      privacidade disponíveis.
+    </p>
+
+    <h3>7. Serviços de terceiros</h3>
+    <p>
+      Algumas funcionalidades podem depender de serviços
+      disponibilizados pelo sistema operativo Android,
+      fabricante do dispositivo ou outros fornecedores.
+      Esses serviços podem possuir políticas de
+      privacidade próprias.
+    </p>
+
+    <h3>8. Direitos e controlo do utilizador</h3>
+    <p>
+      O utilizador pode gerir os dados guardados na
+      aplicação através das funcionalidades disponíveis
+      e das configurações do seu dispositivo.
+      A desinstalação da aplicação ou a eliminação
+      dos seus dados pode resultar na perda de
+      informações armazenadas localmente.
+    </p>
+
+    <h3>9. Alterações a esta política</h3>
+    <p>
+      Esta Política de Privacidade poderá ser actualizada
+      para acompanhar alterações na aplicação, nas suas
+      funcionalidades ou nos serviços utilizados.
+      A data da última atualização será indicada nesta página.
+    </p>
+
+    <h3>10. Contacto</h3>
+    <p>
+      Para dúvidas ou questões relacionadas com esta
+      Política de Privacidade, contacte:
+    </p>
+    <p>
+      <strong>Desenvolvedor:</strong> Tudo Na Mesa<br>
+      <strong>Email:</strong>
+      <a href="mailto:tddolis16@gmail.com">
+        tddolis16@gmail.com
+      </a>
+    </p>
+  </section>
+
+  <section class="card" id="termos">
+    <h2>Termos e Condições</h2>
+    <p class="updated">Última atualização: 24 de Dezembro de 2026</p>
+
+    <p>
+      Ao instalar ou utilizar o MinhasTarefas 1.0,
+      o utilizador concorda com os seguintes termos.
+    </p>
+
+    <h3>1. Finalidade da aplicação</h3>
+    <p>
+      O MinhasTarefas 1.0 é uma aplicação destinada
+      à organização pessoal, permitindo gerir tarefas,
+      notas e outras funcionalidades disponibilizadas
+      na versão instalada.
+    </p>
+
+    <h3>2. Responsabilidade do utilizador</h3>
+    <p>
+      O utilizador é responsável pelas informações
+      introduzidas na aplicação, pela segurança do
+      dispositivo e pela conservação das suas cópias
+      de segurança.
+    </p>
+
+    <h3>3. Utilização adequada</h3>
+    <p>
+      A aplicação deve ser utilizada de forma legal
+      e responsável. Não é permitido utilizar as suas
+      funcionalidades para actividades ilícitas ou
+      prejudiciais a terceiros.
+    </p>
+
+    <h3>4. Disponibilidade</h3>
+    <p>
+      O desenvolvedor procura manter a aplicação
+      funcional, mas não garante disponibilidade
+      ininterrupta nem ausência total de erros.
+      Algumas funcionalidades podem depender
+      do dispositivo e da versão do Android.
+    </p>
+
+    <h3>5. Publicidade</h3>
+    <p>
+      Poderão ser apresentados anúncios em futuras
+      versões da aplicação. Quando essa funcionalidade
+      estiver activa, os anúncios serão apresentados
+      de acordo com a Política de Privacidade e as
+      regras aplicáveis aos fornecedores de publicidade.
+    </p>
+
+    <h3>6. Propriedade intelectual</h3>
+    <p>
+      A aplicação, a sua identidade visual e os
+      respectivos elementos pertencem aos seus
+      titulares ou são utilizados com autorização.
+      Não é permitida a cópia ou distribuição não
+      autorizada dos elementos protegidos.
+    </p>
+
+    <h3>7. Alterações aos termos</h3>
+    <p>
+      Estes Termos e Condições poderão ser actualizados
+      sempre que necessário. A versão mais recente
+      estará disponível nesta página.
+    </p>
+
+    <h3>8. Contacto</h3>
+    <p>
+      Para questões relacionadas com estes termos,
+      contacte
+      <a href="mailto:tddolis16@gmail.com">
+        tddolis16@gmail.com
+      </a>.
+    </p>
+  </section>
+
+  <section class="card" id="contacto">
+    <h2>Contacto e Suporte</h2>
+
+    <p>
+      Precisas de ajuda ou queres comunicar um problema
+      relacionado com o MinhasTarefas 1.0?
+    </p>
+
+    <div class="highlight">
+      <strong>Desenvolvido por Tudo Na Mesa</strong><br>
+      Email:
+      <a href="mailto:tddolis16@gmail.com">
+        tddolis16@gmail.com
+      </a>
+    </div>
+
+    <p>
+      Agradecemos a tua confiança e por utilizares
+      o MinhasTarefas 1.0.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 MinhasTarefas 1.0</p>
+  <p>Desenvolvido por Tudo Na Mesa.</p>
+
+  <p style="margin-top:12px;">
+    <a href="#inicio">Início</a>
+    <a href="#privacidade">Privacidade</a>
+    <a href="#termos">Termos</a>
+    <a href="#contacto">Contacto</a>
+  </p>
+</footer>
+
+</body>
+</html>
